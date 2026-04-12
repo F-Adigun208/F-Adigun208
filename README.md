@@ -44,7 +44,8 @@ When I'm not working with data, I enjoy [Your Hobby or Passion, e.g., creating c
   <img src="https://img.shields.io/badge/Power%20BI-Expert-F2C811?style=flat&logo=powerbi&logoColor=black" alt="Power BI Skill Badge">
   <img src="https://img.shields.io/badge/Excel-Expert-217346?style=flat&logo=microsoft-excel&logoColor=white" alt="Excel Skill Badge">
   <img src="https://img.shields.io/badge/STATA-Experience-E97627?style=flat&logo=mysql&logoColor=white" alt="STATA Skill Badge">
-  <img src="https://img.shields.io/badge/Eviews-Experience-217346?style=flat&logo=microsoft-excel&logoColor=white" alt="Eviews Skill Badge">
+  <img src="https://img.shields.io/badge/Eviews-Experience-FF6868?style=flat&logo=microsoft-excel&logoColor=white" alt="Eviews Skill Badge">
+  
 #### Business Intelligence & Analytics
 <p>
   <img src="https://img.shields.io/badge/Statistical%20Analysis-Experienced-4ECDC4?style=flat" alt="Statistical Analysis Skill Badge">
