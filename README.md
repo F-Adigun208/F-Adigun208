@@ -24,9 +24,9 @@ Driven by a detail-oriented and problem-solving mindset, I am passionate about l
       
 ## 🔭 What I'm Currently Working On 
 
-- **Project A:** [Brief, one-line description of a project, e.g., Building a sales forecasting model in Python.]  
-- **Project B:** [Brief, one-line description of another project, e.g., Creating an interactive marketing dashboard in Power BI.]
-- **Content Creation:** [e.g., Developing new tutorials on data visualization for my YouTube channel.]
+- **Project A:** [ Creating an interactive Customer Shopping Behavior dashboard in Excel.]  
+- **Project B:** [Interogation and Manipulation of Sales information data (Complex Queries) in SQL.]
+- **Content Creation:** [Creating an interactive Helathcare Workforce Mental Health Dashboard in Power BI.]
 
 ## 🌱 Currently Learning 
 
