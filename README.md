@@ -1,4 +1,4 @@
-## Hi there, I'm [Your Name] 👋
+## Hi there, I'm [Folorunsho Adigun] 👋
 
 <div align="center">
   <!--  You can customize the typing text in the "lines=" section of the URL below -->
@@ -26,12 +26,11 @@ Driven by a detail-oriented and problem-solving mindset, I am passionate about l
 
 - **Project A:** [ Creating an interactive Customer Shopping Behavior dashboard in Excel.]  
 - **Project B:** [Interogation and Manipulation of Sales information data (Complex Queries) in SQL.]
-- **Content Creation:** [Creating an interactive Helathcare Workforce Mental Health Dashboard in Power BI.]
+- **Project C:** [Creating an interactive Healthcare Workforce Mental Health Dashboard in Power BI.]
 
 ## 🌱 Currently Learning 
 
-- [A new skill or technology you're exploring, e.g., Advanced machine learning techniques in Scikit-learn.]
-- [Another skill, e.g., Cloud data warehousing with Google BigQuery.]
+- [IT Auditing and Governance, Risk and Compliance (GRC) with Think Cloudly.]
 
 ## 🛠️ Technical Skillset
 
