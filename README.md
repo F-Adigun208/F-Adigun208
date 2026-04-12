@@ -13,11 +13,11 @@
 </p>
 
 ## 🚀 About Me 
-I'm a data analyst passionate about helping businesses make sense of their data. I enjoy transforming complex, messy datasets into clear stories and actionable insights.
+I am a data analyst with an extensive experience in transforming complex datasets into actionable insights that drive business performance. With a strong academic background in economics and business, I combine statistical analysis with data analytics to uncover trends, build predictive models, and support strategic decision-making.
 
-My focus is on building dashboards that get used, automating repetitive tasks to free up teams for more interesting problems, and creating models that help businesses plan for the future.
+I specialize in SQL, Excel, and Power BI, with hands-on experience in data extraction, ETL processes, data modelling, data automation and dashboard development. I have led analytics initiatives that improved operational efficiency and reduced costs, while delivering clear, impactful insights to stakeholders.
 
-When I'm not working with data, I enjoy [Your Hobby or Passion, e.g., creating content, hiking, mentoring others, etc.]. I love the "aha!" moment when data reveals something new and useful.
+Driven by a detail-oriented and problem-solving mindset, I am passionate about leveraging data to solve real-world business challenges, provide solution to unanswered business question and support data-driven growth
 
 <!-- 🌐 Replace "your-username" with your actual GitHub username -->
 ### [🏆 Check Out My Full Portfolio Website](https://your-username.github.io/)
